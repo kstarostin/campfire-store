@@ -7,6 +7,8 @@
 
 It is a single-page app for browsing outdoor gear, managing a cart and wishlist, checking out, and viewing orders. The UI talks to the REST API over HTTPS and supports English/German plus USD/EUR.
 
+**Live demo:** [campfire-store.netlify.app](https://campfire-store.netlify.app)
+
 ## Storefront features
 
 1. Localized routes under `/{lang}/…` (`en`, `de`) with language and currency preferences persisted in the browser.
